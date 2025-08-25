@@ -1,0 +1,39 @@
+# Python virtual environments
+api/.venv/
+spark_job/.venv/
+
+# Compiled Python files
+__pycache__/
+*.pyc
+
+# Environment and secrets
+snowflake/.env
+*.env
+
+# Data files
+/data/*.csv
+
+# Configs
+/configs/*.yml
+/configs/*.yaml
+
+# Docker
+*.log
+docker-compose.override.yml
+
+# Grafana data/plugins
+/configs/grafana/
+
+# Jupyter and notebooks
+*.ipynb
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Other
+*.sqlite3
+
+# Ignore seed files
+/data/seed_events.csv
